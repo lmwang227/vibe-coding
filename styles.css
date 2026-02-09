@@ -1,0 +1,41 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #FFD700; /* Bright Gold */
+}
+.big-font {
+    font-family: 'Black Han Sans', sans-serif;
+    line-height: 1;
+}
+.heavy-shadow {
+    box-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+}
+.btn-heavy {
+    box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+    transition: all 0.1s;
+}
+.btn-heavy:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px 0px rgba(0,0,0,1);
+}
+.correct-flash { animation: flashGreen 0.4s ease-out; }
+@keyframes flashGreen {
+    0% { background-color: #22c55e; }
+    100% { background-color: white; }
+}
+.wrong-shake { animation: shake 0.3s ease-in-out; }
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-15px); }
+    75% { transform: translateX(15px); }
+}
+/* Custom scrollbar for history */
+#history-list::-webkit-scrollbar {
+    width: 10px;
+}
+#history-list::-webkit-scrollbar-track {
+    background: #000;
+}
+#history-list::-webkit-scrollbar-thumb {
+    background: #FFD700;
+    border: 2px solid black;
+}
